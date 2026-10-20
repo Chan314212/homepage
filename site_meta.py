@@ -88,6 +88,7 @@ def section_nav(current: str) -> str:
 # 每个条目：(路径, 优先级, 变更频率)。文章页由 build_sitemap.py 自动追加。
 STATIC_PAGES = [
     ("/", "1.0", "weekly"),
+    ("/resume/", "0.7", "monthly"),
     ("/notes/", "0.8", "weekly"),
     ("/reading/", "0.7", "monthly"),
     ("/essays/", "0.6", "monthly"),

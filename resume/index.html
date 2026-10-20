@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈鸿晖 · 简历</title>
+<meta name="description" content="陈鸿晖的简历：半导体工艺与失效分析。CMOS 芯片 TSV 封装九道工序独立作业经验，PFA 失效分析方案设计与 FIB+TEM 检测对接，兼做 Python 与神经网络数据分析。">
+<link rel="canonical" href="https://huey314.online/resume/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:site_name" content="陈鸿晖">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="陈鸿晖 · 简历">
+<meta property="og:description" content="半导体工艺与失效分析 · CMOS TSV 封装 · PFA 方案设计 · FIB+TEM · Python 与神经网络。">
+<meta property="og:url" content="https://huey314.online/resume/">
+<meta property="og:image" content="https://huey314.online/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="image_src" href="https://huey314.online/assets/og-image.png">
+<meta itemprop="image" content="https://huey314.online/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="陈鸿晖 · 简历">
+<meta name="twitter:description" content="半导体工艺与失效分析 · CMOS TSV 封装 · PFA 方案设计 · FIB+TEM · Python 与神经网络。">
+<meta name="twitter:image" content="https://huey314.online/assets/og-image.png">
+<style>
+:root {
+  --ink: #1a1d21;
+  --muted: #5b6570;
+  --line: #e3e7ea;
+  --accent: #0d7a44;
+  --tint: #f4f8f5;
+  --tag: #eef2f0;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  background: #fff;
+  color: var(--ink);
+  line-height: 1.72;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(13,122,68,.16); }
+.page { max-width: 820px; margin: 0 auto; padding: 32px 28px 56px; }
+
+.topbar { margin-bottom: 22px; font-size: .88rem; }
+.topbar a { color: var(--muted); text-decoration: none; }
+.topbar a:hover { color: var(--accent); }
+
+header { border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 20px; }
+h1 { font-size: 1.9rem; letter-spacing: .05em; line-height: 1.2; }
+.role { margin-top: 5px; color: var(--accent); font-weight: 600; font-size: 1.02rem; letter-spacing: .02em; }
+.contact { margin-top: 8px; color: var(--muted); font-size: .9rem; }
+.contact span:not(:last-child)::after { content: '·'; margin: 0 8px; color: var(--line); }
+.contact a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); }
+.contact a:hover { color: var(--accent); border-color: var(--accent); }
+
+section { margin-bottom: 18px; }
+h2 {
+  font-size: .82rem;
+  letter-spacing: .18em;
+  color: var(--accent);
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 700;
+}
+p { font-size: .95rem; }
+p + p { margin-top: 6px; }
+.muted { color: var(--muted); }
+.lead p { font-size: .95rem; }
+
+/* ---------- 工艺流程图 ---------- */
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 10px 0 2px; }
+.flow span {
+  background: #fff;
+  border: 1px solid rgba(13,122,68,.3);
+  color: var(--accent);
+  border-radius: 5px;
+  padding: 2px 8px;
+  font-size: .82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.flow i { color: var(--line); font-style: normal; font-size: .8rem; }
+.flow-note { font-size: .8rem; color: var(--muted); margin-top: 6px; }
+
+/* ---------- 经历 ---------- */
+.item { margin-bottom: 12px; break-inside: avoid; }
+.item:last-child { margin-bottom: 0; }
+.item-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; break-after: avoid; }
+.item-title { font-weight: 700; font-size: 1rem; }
+.item-org { color: var(--muted); font-size: .9rem; font-weight: 400; margin-left: 8px; }
+.item-period { color: var(--muted); font-size: .84rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.item ul { margin: 5px 0 0 18px; }
+.item li { font-size: .92rem; margin-bottom: 2px; }
+.item li::marker { color: var(--accent); }
+
+/* ---------- 技能 ---------- */
+.kv { display: grid; grid-template-columns: 76px 1fr; gap: 5px 14px; align-items: baseline; }
+.kv dt { font-size: .86rem; color: var(--muted); }
+.kv dd { font-size: .92rem; }
+
+/* ---------- 教育 ---------- */
+.edu-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px; break-after: avoid; }
+.edu-extra { margin-top: 6px; font-size: .9rem; color: var(--muted); }
+.awards { margin: 6px 0 0 18px; }
+.awards li { font-size: .9rem; color: var(--muted); margin-bottom: 1px; }
+.awards li::marker { color: var(--line); }
+
+/* ---------- 底部 ---------- */
+.actions { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  background: #fff;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: .9rem;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .2s, color .2s;
+}
+.btn:hover { background: var(--accent); color: #fff; }
+.btn.ghost { border-color: var(--line); color: var(--muted); }
+.btn.ghost:hover { background: var(--tint); color: var(--accent); border-color: var(--accent); }
+
+footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+footer a { color: var(--muted); }
+
+@media (max-width: 620px) {
+  .page { padding: 28px 20px 48px; }
+  h1 { font-size: 1.6rem; }
+  .item-head { flex-direction: column; gap: 2px; }
+  .kv { grid-template-columns: 1fr; gap: 2px; }
+  .kv dd { margin-bottom: 6px; }
+}
+
+/* ---------- 打印（目标：单页 A4） ---------- */
+@media print {
+  @page { size: A4; margin: 12mm 13mm; }
+  body { font-size: 10pt; line-height: 1.45; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .page { padding: 0; max-width: none; }
+  .no-print { display: none !important; }
+  header { padding-bottom: 7px; margin-bottom: 11px; }
+  h1 { font-size: 17pt; }
+  .role { font-size: 10.5pt; }
+  .contact { font-size: 9.4pt; margin-top: 5px; }
+  section { margin-bottom: 10px; }
+  section:last-of-type { margin-bottom: 0; }
+  h2 { font-size: 8.6pt; margin-bottom: 6px; padding-bottom: 3px; break-after: avoid; }
+  .lead p { font-size: 9.6pt; }
+  .item { margin-bottom: 8px; }
+  .item-title { font-size: 10.4pt; }
+  .item li, .edu-extra, .awards li, .kv dd, p { font-size: 9.8pt; }
+  .kv { grid-template-columns: 68px 1fr; gap: 3px 12px; }
+  .flow span { font-size: 8.6pt; padding: 1px 6px; border-color: #999; }
+  .flow i { font-size: 8pt; }
+  .flow-note { font-size: 8.2pt; margin-top: 3px; }
+  .awards li { line-height: 1.4; }
+  footer { margin-top: 10px; padding-top: 7px; font-size: 8pt; }
+  a { color: var(--ink) !important; text-decoration: none; border: none !important; }
+  .contact span:not(:last-child)::after { color: #bbb; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topbar no-print"><a href="/">← 回主页</a></div>
+
+  <header>
+    <h1>陈鸿晖</h1>
+    <p class="role">半导体工艺 · 失效分析</p>
+    <p class="contact">
+      <span>南京</span>
+      <span><a href="mailto:chhh314212@outlook.com">chhh314212@outlook.com</a></span>
+      <span><a href="https://github.com/Chan314212" target="_blank" rel="noopener">github.com/Chan314212</a></span>
+      <span><a href="https://huey314.online/" target="_blank" rel="noopener">huey314.online</a></span>
+    </p>
+  </header>
+
+  <section class="lead">
+    <p>
+      物理学本科毕业，先去 fab 做 TSV 封装，现在给客户做失效分析方案。
+    </p>
+    <p>
+      半导体这边，TSV 的九道工序我一道一道都独立做过；PFA 的片子看得多了，FIB 切哪儿、TEM 看什么，能自己拿主意。
+      空下来写 Python，AI 工具换过好几轮。
+    </p>
+  </section>
+
+  <section>
+    <h2>工作经历</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <div><span class="item-title">方案工程师</span><span class="item-org">胜科纳米</span></div>
+        <span class="item-period">2026 — 至今</span>
+      </div>
+      <ul>
+        <li>客户说要查某个不良，先问清楚看哪一层、切在哪个位置，再写成实验室能照着做的方案。</li>
+        <li>主做 PFA，检测走 FIB + TEM：FIB 定点取样，TEM 看结构和缺陷。</li>
+        <li>方案交出去还要跟实验员对；做偏了、做不出来，回头改方案。</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div><span class="item-title">TD 助理工程师</span><span class="item-org">科阳半导体</span></div>
+        <span class="item-period">2025.03 — 2026</span>
+      </div>
+      <ul>
+        <li>做 CMOS 芯片的 TSV 封装。九道工序我都独立作业过，从键合一直到切割。</li>
+        <li>新产品导入时写 SOP、也跟着改；量产线上找替代物料，验证过才敢换。</li>
+      </ul>
+      <div class="flow">
+        <span>键合</span><i>→</i><span>研磨</span><i>→</i><span>光刻槽</span><i>→</i><span>蚀刻槽</span><i>→</i><span>光刻孔</span><i>→</i><span>蚀刻孔</span><i>→</i><span>RDL 重布线</span><i>→</i><span>植球</span><i>→</i><span>切割</span>
+      </div>
+      <p class="flow-note">TSV 封装流程，按实际作业顺序</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>项目</h2>
+
+    <div class="item">
+      <div class="item-head">
+        <div><span class="item-title">物理教学软件</span><span class="item-org">学校项目</span></div>
+        <span class="item-period">2022.09 — 2025.03</span>
+      </div>
+      <ul>
+        <li>给中学生做物理教学软件，我负责手机光谱仪那部分功能的程序编写。</li>
+        <li>实验怎么设计、软件里怎么呈现，跟导师和学长一起定，然后自己把代码写出来。</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div><span class="item-title">个人站点与日常自动化</span></div>
+        <span class="item-period">持续</span>
+      </div>
+      <ul>
+        <li>用 Python 写了个生成器，把 Markdown 变成静态页；这个简历页也是自己搭的。</li>
+        <li>家里 NAS 上跑脚本：定时取数据、盯服务状态，能少点几次鼠标就少点几次。</li>
+        <li>毕业论文拿神经网络处理拉曼光谱，清洗、训练、看结果都是自己来。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>技能与证书</h2>
+    <dl class="kv">
+      <dt>工艺</dt>
+      <dd>CMOS TSV 封装（键合 / 研磨 / 光刻 / 蚀刻 / RDL / 植球 / 切割）、FIB 制样、TEM 结果判读</dd>
+      <dt>编程</dt>
+      <dd>Python（脚本、数据处理、静态站点生成）、Java、Dart</dd>
+      <dt>软件</dt>
+      <dd>Photoshop、Premiere、Office、CAD</dd>
+      <dt>证书</dt>
+      <dd>英语六级、计算机二级（Office）</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>教育与获奖</h2>
+    <div class="edu-head">
+      <div><span class="item-title">江苏师范大学</span><span class="item-org">物理学 · 本科</span></div>
+      <span class="item-period">2021.09 — 2025.03</span>
+    </div>
+    <ul class="awards">
+      <li>全国物理实验竞赛三等奖；校二等奖学金；国家励志奖学金</li>
+      <li>专利《结合智能手机 CMOS 的微型光谱仪》（申请）；计算机设计大赛校三等奖；数学建模竞赛三等奖</li>
+      <li>班级宣传委员，管过班级公众号的稿子和海报</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>兴趣</h2>
+    <p>骑车，单日最长 85 公里（雨花台到六合竹镇）；读书、听音乐，也拆设备。</p>
+  </section>
+
+  <div class="actions no-print">
+    <button class="btn" onclick="window.print()" aria-label="打印或另存为 PDF">打印 / 另存为 PDF</button>
+    <a class="btn ghost" href="/">回主页</a>
+  </div>
+
+  <footer>
+    <p>本页内容随工作进展更新 · <a href="https://huey314.online/">huey314.online</a> · 更新于 2026-10</p>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -159,29 +159,6 @@ section { padding: 72px 0; }
 .card p { color: var(--text); font-size: .95rem; margin-top: 6px; }
 .card p.muted { color: var(--muted); }
 
-/* ---------- Skills ---------- */
-.skills { display: flex; flex-wrap: wrap; gap: 10px; }
-.skill {
-  background: var(--bg-soft);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 8px 16px;
-  font-size: .9rem;
-  transition: border-color .2s, transform .2s;
-}
-.skill:hover { border-color: var(--accent); transform: translateY(-2px); }
-
-/* ---------- Projects ---------- */
-.project { display: flex; gap: 16px; align-items: flex-start; }
-.project .icon {
-  flex-shrink: 0;
-  width: 40px; height: 40px;
-  border-radius: 10px;
-  background: rgba(126,224,163,.12);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.2rem;
-}
-
 /* ---------- Interests ---------- */
 .interests { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
 .interest {
@@ -209,6 +186,18 @@ footer a:hover { text-decoration: underline; }
 .filing { margin-top: 6px; }
 .filing-link { color: var(--accent-2) !important; text-decoration: none; display: inline-flex; align-items: center; vertical-align: middle; }
 .filing-link:hover { color: var(--accent-2) !important; text-decoration: underline; }
+
+/* ---------- Résumé entry (页脚低调入口) ---------- */
+.resume-entry { margin-bottom: 18px; }
+.resume-entry a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: .88rem;
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 1px;
+  transition: color .2s, border-color .2s;
+}
+.resume-entry a:hover { color: var(--accent); border-color: var(--accent); }
 
 /* ---------- Notes entry ---------- */
 .note-entry {
@@ -253,8 +242,8 @@ footer a:hover { text-decoration: underline; }
     <h1 class="reveal">陈鸿晖</h1>
     <p class="tagline">物理学出身 · 半导体方案工程师 · 数码折腾党</p>
     <p class="sub">
-      江苏师范大学物理学 2025 届本科毕业生，现居南京，在半导体行业做 FIB 切片方案工程师。
-      白天跟芯片缺陷打交道，晚上折腾黑苹果、刷机、骑行和一切能拆开的东西。
+      南京。白天在半导体行业跟芯片缺陷打交道，晚上折腾黑苹果、刷机、NAS 自托管，
+      骑车、读书，把一切能拆开的东西拆开看看。
     </p>
     <div class="meta">
       <span>📍 南京</span>
@@ -277,66 +266,14 @@ footer a:hover { text-decoration: underline; }
     <h2 class="section-title reveal">关于我</h2>
     <div class="card reveal">
       <p>
-        2021 年进入江苏师范大学物理系，2025 年毕业。物理竞赛拿过奖，也折腾着申请了手机光谱仪的专利——
-        算是把"实验室思维"带进了生活。毕业后来到南京，进入半导体行业，
-        现在的工作是把客户的失效分析需求翻译成 FIB 切片方案：沟通、设计、执行、交付。
+        物理学专业出身，现在在南京工作。比起把日子过成一条直线，我更喜欢把手边的东西研究透：
+        Android 从 Magisk 刷到 KernelSU，黑苹果 OpenCore 配过好几台机器，给 AMD 主板解过 BIOS 锁，
+        电脑常年 Windows + Linux 双系统，家里还攒了台 7×24 小时跑的 NAS。
       </p>
       <p class="muted" style="margin-top:10px;">
-        工作之外，我是个重度数码折腾者：Android 从 Magisk 刷到 KernelSU，黑苹果 OpenCore 配过好几台机器，
-        给 AMD 主板解过 BIOS 锁，电脑常年 Windows + Linux 双系统。
-        折腾的乐趣在于把一个东西彻底搞明白。
+        折腾的乐趣在于把一个东西彻底搞明白 —— 搞明白之后，它才真正属于我。
+        这套逻辑也顺手用在了别处：骑车要摸清路线，读书要摸清作者想说什么。
       </p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SKILLS ================= -->
-<section id="skills">
-  <div class="container">
-    <h2 class="section-title reveal">技能</h2>
-    <div class="skills reveal">
-      <span class="skill">Python</span>
-      <span class="skill">Java</span>
-      <span class="skill">Android 开发</span>
-      <span class="skill">FIB 切片方案</span>
-      <span class="skill">失效分析</span>
-      <span class="skill">OpenCore / 黑苹果</span>
-      <span class="skill">Magisk / KernelSU / LSPosed</span>
-      <span class="skill">AMD BIOS 解锁</span>
-      <span class="skill">Linux / 双系统</span>
-      <span class="skill">NAS 自托管</span>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PROJECTS ================= -->
-<section id="projects">
-  <div class="container">
-    <h2 class="section-title reveal">项目与经历</h2>
-    <div class="card project reveal">
-      <div class="icon">🔬</div>
-      <div>
-        <h3>手机光谱仪专利</h3>
-        <span class="period">大学期间</span>
-        <p>申请了手机光谱仪相关专利——把实验室仪器装进手机，物理系的浪漫是让科学触手可及。</p>
-      </div>
-    </div>
-    <div class="card project reveal">
-      <div class="icon">🏆</div>
-      <div>
-        <h3>物理实验竞赛获奖</h3>
-        <span class="period">大学期间</span>
-        <p>物理实验类竞赛获奖，动手能力和实验设计能力的证明。</p>
-      </div>
-    </div>
-    <div class="card project reveal">
-      <div class="icon">🧩</div>
-      <div>
-        <h3>DIY NAS 与自托管</h3>
-        <span class="period">持续进行</span>
-        <p>从零攒了一台低功耗 NAS（i3-8100T + DDR3 魔改主板），上面跑着 AI Agent、下载、媒体服务——
-          喜欢把家变成一个可以自己控制的小数据中心。</p>
-      </div>
     </div>
   </div>
 </section>
@@ -370,8 +307,7 @@ footer a:hover { text-decoration: underline; }
   </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
-<section id="contact">
+<!-- ================= CONTACT ================= --><section id="contact">
   <div class="container">
     <h2 class="section-title reveal">联系我</h2>
     <div class="card reveal">
@@ -387,6 +323,7 @@ footer a:hover { text-decoration: underline; }
 
 <footer>
   <div class="container">
+    <p class="resume-entry"><a href="/resume/">工作经历与技能 →</a></p>
     <p>© <span id="year"></span> 陈鸿晖 · 用物理学的方式理解世界，用工程师的方式改造世界</p>
     <p style="margin-top:6px;">Powered by <a href="https://pages.edgeone.cloud" target="_blank" rel="noopener">EdgeOne Pages</a></p>
     <p class="filing"><a class="filing-link" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2026058485号-1</a> · <a class="filing-link" href="https://beian.mps.gov.cn/#/query/webSearch?code=32011402012693" target="_blank" rel="noopener">苏公网安备32011402012693号</a></p>
