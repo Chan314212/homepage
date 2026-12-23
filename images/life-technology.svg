@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="技术与创造主题占位插图">
+  <rect width="1200" height="900" fill="#242522"/>
+  <!-- grid -->
+  <g stroke="#687568" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="750" x2="1200" y2="750"/>
+    <line x1="150" y1="0" x2="150" y2="900"/>
+    <line x1="300" y1="0" x2="300" y2="900"/>
+    <line x1="450" y1="0" x2="450" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="750" y1="0" x2="750" y2="900"/>
+    <line x1="900" y1="0" x2="900" y2="900"/>
+    <line x1="1050" y1="0" x2="1050" y2="900"/>
+  </g>
+  <!-- concentric arcs -->
+  <g fill="none" stroke="#A18C72">
+    <circle cx="600" cy="450" r="300" stroke-width="1.5" opacity="0.7"/>
+    <circle cx="600" cy="450" r="210" stroke-width="1.5" opacity="0.8"/>
+    <circle cx="600" cy="450" r="120" stroke-width="1.5" opacity="0.9"/>
+  </g>
+  <circle cx="600" cy="450" r="46" fill="#F6F5F1"/>
+  <circle cx="600" cy="450" r="16" fill="#687568"/>
+  <!-- nodes and connections -->
+  <g stroke="#687568" stroke-width="1.5" fill="#F6F5F1">
+    <line x1="300" y1="300" x2="450" y2="450"/>
+    <line x1="900" y1="600" x2="750" y2="450"/>
+    <line x1="900" y1="300" x2="750" y2="450"/>
+    <line x1="300" y1="600" x2="450" y2="450"/>
+  </g>
+  <g fill="#F6F5F1">
+    <rect x="282" y="282" width="36" height="36"/>
+    <rect x="882" y="282" width="36" height="36"/>
+    <rect x="882" y="582" width="36" height="36"/>
+    <rect x="282" y="582" width="36" height="36"/>
+  </g>
+  <g fill="#A18C72">
+    <circle cx="150" cy="150" r="8"/>
+    <circle cx="1050" cy="150" r="8"/>
+    <circle cx="150" cy="750" r="8"/>
+    <circle cx="1050" cy="750" r="8"/>
+  </g>
+  <!-- small bars -->
+  <g fill="#687568" opacity="0.9">
+    <rect x="120" y="120" width="6" height="42"/>
+    <rect x="132" y="132" width="6" height="30"/>
+    <rect x="144" y="108" width="6" height="54"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="旅行与探索主题占位插图">
+  <rect width="1200" height="900" fill="#DEDED7"/>
+  <!-- sky -->
+  <rect width="1200" height="620" fill="#EEEDE7"/>
+  <circle cx="950" cy="200" r="86" fill="#A18C72"/>
+  <!-- buildings -->
+  <rect x="70" y="300" width="190" height="500" fill="#B8B6AC"/>
+  <rect x="250" y="200" width="230" height="600" fill="#242522"/>
+  <rect x="470" y="360" width="170" height="440" fill="#F6F5F1" stroke="#242522" stroke-width="2"/>
+  <rect x="630" y="280" width="220" height="520" fill="#687568"/>
+  <rect x="840" y="420" width="290" height="380" fill="#A59B8A"/>
+  <!-- windows -->
+  <g fill="#F6F5F1" opacity="0.85">
+    <rect x="290" y="240" width="26" height="38"/>
+    <rect x="340" y="240" width="26" height="38"/>
+    <rect x="390" y="240" width="26" height="38"/>
+    <rect x="290" y="310" width="26" height="38"/>
+    <rect x="340" y="310" width="26" height="38"/>
+    <rect x="390" y="310" width="26" height="38"/>
+    <rect x="290" y="380" width="26" height="38"/>
+    <rect x="340" y="380" width="26" height="38"/>
+    <rect x="390" y="380" width="26" height="38"/>
+    <rect x="508" y="410" width="92" height="170" fill="#242522"/>
+    <rect x="110" y="350" width="28" height="36"/>
+    <rect x="160" y="350" width="28" height="36"/>
+    <rect x="110" y="420" width="28" height="36"/>
+    <rect x="160" y="420" width="28" height="36"/>
+  </g>
+  <g fill="#EEEDE7" opacity="0.55">
+    <rect x="674" y="320" width="24" height="34"/>
+    <rect x="724" y="320" width="24" height="34"/>
+    <rect x="774" y="320" width="24" height="34"/>
+    <rect x="674" y="390" width="24" height="34"/>
+    <rect x="724" y="390" width="24" height="34"/>
+    <rect x="774" y="390" width="24" height="34"/>
+    <rect x="674" y="460" width="24" height="34"/>
+    <rect x="724" y="460" width="24" height="34"/>
+    <rect x="774" y="460" width="24" height="34"/>
+  </g>
+  <!-- street -->
+  <rect y="760" width="1200" height="140" fill="#242522"/>
+  <g stroke="#EEEDE7" stroke-width="4" stroke-dasharray="40 34">
+    <line x1="0" y1="830" x2="1200" y2="830"/>
+  </g>
+  <!-- birds -->
+  <g fill="none" stroke="#242522" stroke-width="3" stroke-linecap="round">
+    <path d="M120 160 Q132 148 144 160 Q156 148 168 160"/>
+    <path d="M190 120 Q200 110 210 120 Q220 110 230 120"/>
+  </g>
+  <!-- arch detail on left -->
+  <path d="M70 560 V500 A95 95 0 0 1 260 500 V560 Z" fill="#EEEDE7" opacity="0.65"/>
+</svg>

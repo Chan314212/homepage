@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="健身与运动主题占位插图">
+  <rect width="1200" height="900" fill="#F6F5F1"/>
+  <circle cx="880" cy="230" r="110" fill="#A18C72"/>
+  <!-- distant hills -->
+  <path d="M0 560 Q240 380 480 520 Q700 400 920 520 Q1080 440 1200 540 V900 H0 Z" fill="#DEDED7"/>
+  <path d="M0 650 Q260 500 520 620 Q780 520 1200 660 V900 H0 Z" fill="#B9BDB2"/>
+  <path d="M0 760 Q300 660 620 740 Q920 660 1200 760 V900 H0 Z" fill="#687568"/>
+  <!-- road -->
+  <path d="M520 900 L660 900 L640 700 L600 700 Z" fill="#242522"/>
+  <g stroke="#F6F5F1" stroke-width="6" stroke-dasharray="34 26">
+    <line x1="622" y1="700" x2="598" y2="900"/>
+  </g>
+  <!-- cyclist silhouette -->
+  <g transform="translate(575 520)" fill="none" stroke="#242522" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="110" r="44"/>
+    <circle cx="130" cy="110" r="44"/>
+    <path d="M0 110 L50 50 L110 50 L130 110 M50 50 L80 110 L0 110 M110 50 L124 30 H166"/>
+    <path d="M58 40 L98 24 L100 46 L58 52 Z" fill="#242522"/>
+    <path d="M80 48 L96 78 L118 64"/>
+  </g>
+  <!-- grid marks -->
+  <g stroke="#242522" stroke-width="1" opacity="0.25">
+    <line x1="80" y1="80" x2="80" y2="820"/>
+    <line x1="1120" y1="80" x2="1120" y2="820"/>
+  </g>
+  <rect x="80" y="80" width="6" height="80" fill="#A18C72"/>
+</svg>

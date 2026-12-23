@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="阅读与学习主题占位插图">
+  <rect width="1200" height="900" fill="#EEEDE7"/>
+  <!-- window light -->
+  <rect x="720" y="80" width="360" height="460" fill="#F6F5F1" stroke="#242522" stroke-width="2"/>
+  <line x1="900" y1="80" x2="900" y2="540" stroke="#242522" stroke-width="2"/>
+  <line x1="720" y1="300" x2="1080" y2="300" stroke="#242522" stroke-width="2"/>
+  <polygon points="720,540 1080,540 1200,900 620,900" fill="#A18C72" opacity="0.12"/>
+  <!-- desk -->
+  <rect x="0" y="640" width="1200" height="260" fill="#DEDED7"/>
+  <line x1="0" y1="640" x2="1200" y2="640" stroke="#242522" stroke-width="2"/>
+  <!-- open book -->
+  <g transform="translate(300 560)">
+    <path d="M0 60 Q140 10 280 50 L280 190 Q140 160 0 200 Z" fill="#F6F5F1" stroke="#242522" stroke-width="2"/>
+    <path d="M280 50 Q420 10 560 60 L560 200 Q420 160 280 190 Z" fill="#F6F5F1" stroke="#242522" stroke-width="2"/>
+    <line x1="280" y1="50" x2="280" y2="190" stroke="#242522" stroke-width="2"/>
+    <g stroke="#777873" stroke-width="2" opacity="0.6">
+      <line x1="40" y1="85" x2="220" y2="62"/>
+      <line x1="40" y1="115" x2="230" y2="92"/>
+      <line x1="40" y1="145" x2="200" y2="124"/>
+      <line x1="330" y1="66" x2="510" y2="90"/>
+      <line x1="330" y1="96" x2="500" y2="120"/>
+      <line x1="330" y1="126" x2="460" y2="144"/>
+    </g>
+    <rect x="252" y="28" width="56" height="180" fill="#A18C72"/>
+  </g>
+  <!-- cup -->
+  <g transform="translate(940 560)">
+    <path d="M0 20 H120 V150 Q60 190 0 150 Z" fill="#687568"/>
+    <path d="M120 50 Q180 60 160 110 Q145 135 120 130" fill="none" stroke="#687568" stroke-width="14"/>
+    <ellipse cx="60" cy="20" rx="60" ry="14" fill="#F6F5F1" stroke="#242522" stroke-width="2"/>
+  </g>
+  <!-- lamp arc -->
+  <g fill="none" stroke="#242522" stroke-width="2">
+    <path d="M120 640 V300 Q120 240 180 240 H260"/>
+    <path d="M220 240 L300 270 L260 360 Z" fill="#A18C72"/>
+  </g>
+  <rect x="60" y="640" width="180" height="16" fill="#242522"/>
+</svg>

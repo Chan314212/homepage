@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#161b22"/>
-  <g fill="#7ee0a3">
-    <rect x="9" y="8" width="3.4" height="16"/>
-    <rect x="19.6" y="8" width="3.4" height="16"/>
-    <rect x="9" y="14.3" width="14" height="3.4"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#A18C72"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#F6F5F1" stroke-width="1.5"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#F6F5F1">H</text>
 </svg>

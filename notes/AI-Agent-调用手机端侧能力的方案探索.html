@@ -6,7 +6,7 @@
 <title>AI Agent 调用手机端侧能力的方案探索 · 陈鸿晖的折腾笔记</title>
 <meta name="description" content="如果服务器上的 AI 想调用手机的闹钟、日历和 App 界面，应该在手机上写桥接服务，还是直接用 ADB？这篇文章先梳理架构，再把已经被实践推翻的部分标出来。">
 <link rel="canonical" href="https://huey314.online/notes/AI-Agent-%E8%B0%83%E7%94%A8%E6%89%8B%E6%9C%BA%E7%AB%AF%E4%BE%A7%E8%83%BD%E5%8A%9B%E7%9A%84%E6%96%B9%E6%A1%88%E6%8E%A2%E7%B4%A2.html">
-<meta name="theme-color" content="#0d1117">
+<meta name="theme-color" content="#fffaf3">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -20,7 +20,7 @@
 <meta property="og:image" content="https://huey314.online/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="陈鸿晖 · 个人主页">
+<meta property="og:image:alt" content="陈鸿晖 · 小站">
 <link rel="image_src" href="https://huey314.online/assets/og-image.png">
 <meta itemprop="image" content="https://huey314.online/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -35,9 +35,9 @@
 <meta property="article:tag" content="折腾">
 <style>
 :root {
-  --bg: #0d1117; --bg-soft: #161b22; --card: #1a2029;
-  --text: #e6edf3; --muted: #8b949e;
-  --accent: #7ee0a3; --accent-2: #58a6ff; --border: #2d333b;
+  --bg: #fffaf3; --bg-soft: #fff2e8; --card: #ffffff;
+  --text: #423b46; --muted: #948c98;
+  --accent: #ff8fa3; --accent-2: #79c6b2; --border: #f2e6dc;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
@@ -58,7 +58,7 @@ header {
 header::before {
   content: ''; position: absolute; top: -80%; right: -20%;
   width: 500px; height: 500px;
-  background: radial-gradient(circle, rgba(126,224,163,.10), transparent 60%);
+  background: radial-gradient(circle, rgba(255,143,163,.14), transparent 60%);
   pointer-events: none;
 }
 header h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); letter-spacing: .04em; }
@@ -122,7 +122,7 @@ footer {
   transition: color .2s, border-color .2s, background .2s;
 }
 .section-nav a:hover { color: var(--text); border-color: var(--accent-2); }
-.section-nav a.active { color: var(--accent); border-color: var(--accent); background: rgba(126,224,163,.08); }
+.section-nav a.active { color: var(--accent); border-color: var(--accent); background: rgba(255,143,163,.10); }
 </style>
 </head>
 <body>

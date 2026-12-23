@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="建筑拱门与窗格占位图">
+  <rect width="800" height="1000" fill="#EEEDE7"/>
+  <!-- grid -->
+  <g stroke="#DEDED7" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="1000"/>
+    <line x1="280" y1="0" x2="280" y2="1000"/>
+    <line x1="520" y1="0" x2="520" y2="1000"/>
+    <line x1="680" y1="0" x2="680" y2="1000"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="460" x2="800" y2="460"/>
+    <line x1="0" y1="740" x2="800" y2="740"/>
+  </g>
+  <!-- offset frame -->
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#A18C72" stroke-width="1.5"/>
+  <!-- arch -->
+  <path d="M170 940 V400 A230 230 0 0 1 630 400 V940 Z" fill="#F6F5F1" stroke="#242522" stroke-width="2"/>
+  <!-- inside arch: interior -->
+  <clipPath id="archClip">
+    <path d="M170 940 V400 A230 230 0 0 1 630 400 V940 Z"/>
+  </clipPath>
+  <g clip-path="url(#archClip)">
+    <circle cx="410" cy="430" r="82" fill="#A18C72"/>
+    <path d="M170 720 Q400 640 630 720 V940 H170 Z" fill="#687568" opacity="0.9"/>
+    <path d="M170 810 Q400 750 630 810 V940 H170 Z" fill="#3f4a3f" opacity="0.55"/>
+    <g stroke="#F6F5F1" stroke-width="1.5" opacity="0.5">
+      <line x1="400" y1="170" x2="400" y2="940"/>
+      <line x1="270" y1="260" x2="270" y2="940"/>
+      <line x1="530" y1="260" x2="530" y2="940"/>
+      <line x1="180" y1="540" x2="620" y2="540"/>
+    </g>
+  </g>
+  <!-- steps -->
+  <g fill="#DEDED7">
+    <rect x="140" y="940" width="520" height="18"/>
+    <rect x="110" y="958" width="580" height="18"/>
+  </g>
+  <g fill="none" stroke="#242522" stroke-width="1.2" opacity="0.35">
+    <path d="M170 940 V400 A230 230 0 0 1 630 400 V940"/>
+  </g>
+  <!-- small marks -->
+  <circle cx="676" cy="120" r="7" fill="#687568"/>
+  <rect x="676" y="880" width="56" height="2" fill="#242522"/>
+  <rect x="676" y="892" width="36" height="2" fill="#242522"/>
+</svg>

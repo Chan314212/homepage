@@ -1,346 +1,56 @@
 <!DOCTYPE html>
+<!--
+  陈鸿晖 · Personal Space
+  站点内容集中在 src/data/ 下，修改个人信息无需改动组件。
+  canonical / OG 地址在 src/data/profile.ts 的 site.url 中配置。
+-->
 <html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>陈鸿晖 · 个人主页</title>
-<meta name="description" content="陈鸿晖的个人主页：物理学出身，在南京做半导体 FIB 切片方案工程师。这里记录折腾笔记、读书笔记与摘抄——刷机、黑苹果、NAS 自托管、骑行与阅读，也放能直接用的在线小工具。">
-<link rel="canonical" href="https://huey314.online/">
-<meta name="theme-color" content="#0d1117">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<!-- Open Graph（微信、QQ、Telegram、X 等分享预览） -->
-<meta property="og:site_name" content="陈鸿晖">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="陈鸿晖 · 个人主页">
-<meta property="og:description" content="物理学出身，半导体 FIB 方案工程师，数码折腾党。折腾笔记、读书笔记与摘抄，以及在线小工具。">
-<meta property="og:url" content="https://huey314.online/">
-<meta property="og:image" content="https://huey314.online/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="陈鸿晖 · 个人主页">
-<!-- 老派社交爬虫兼容：微信 / QQ 的部分版本不读 og:image，只认这两个 -->
-<link rel="image_src" href="https://huey314.online/assets/og-image.png">
-<meta itemprop="image" content="https://huey314.online/assets/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="陈鸿晖 · 个人主页">
-<meta name="twitter:description" content="物理学出身，半导体 FIB 方案工程师，数码折腾党。折腾笔记、读书笔记与摘抄，以及在线小工具。">
-<meta name="twitter:image" content="https://huey314.online/assets/og-image.png">
-<style>
-:root {
-  --bg: #0d1117;
-  --bg-soft: #161b22;
-  --card: #1a2029;
-  --text: #e6edf3;
-  --muted: #8b949e;
-  --accent: #7ee0a3;
-  --accent-2: #58a6ff;
-  --border: #2d333b;
-}
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.75;
-}
-::selection { background: rgba(126,224,163,.3); }
-.container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>陈鸿晖 · Personal Space</title>
+    <meta
+      name="description"
+      content="陈鸿晖的个人空间。在南京生活，学物理出身，在半导体行业工作。这里记录生活、思考，也留一个认识彼此的入口。"
+    />
+    <meta name="author" content="陈鸿晖" />
+    <meta name="theme-color" content="#F6F5F1" />
+    <meta name="color-scheme" content="light" />
 
-/* ---------- Hero ---------- */
-.hero {
-  min-height: 88vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-}
-.hero::before {
-  content: '';
-  position: absolute;
-  top: -30%; right: -20%;
-  width: 600px; height: 600px;
-  background: radial-gradient(circle, rgba(126,224,163,.12), transparent 60%);
-  pointer-events: none;
-}
-.hero::after {
-  content: '';
-  position: absolute;
-  bottom: -30%; left: -20%;
-  width: 500px; height: 500px;
-  background: radial-gradient(circle, rgba(88,166,255,.10), transparent 60%);
-  pointer-events: none;
-}
-.hero h1 {
-  font-size: clamp(2.2rem, 6vw, 3.6rem);
-  font-weight: 700;
-  letter-spacing: .06em;
-}
-.avatar-wrap {
-  width: 160px; height: 160px;
-  margin: 0 auto 28px;
-  position: relative;
-}
-.avatar-wrap img {
-  width: 100%; height: 100%;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--accent);
-  box-shadow: 0 0 0 6px rgba(126,224,163,.10), 0 8px 32px rgba(0,0,0,.45);
-  display: block;
-  transition: transform .3s ease, box-shadow .3s ease;
-}
-.avatar-wrap:hover img {
-  transform: scale(1.04);
-  box-shadow: 0 0 0 6px rgba(126,224,163,.18), 0 12px 40px rgba(0,0,0,.55);
-}
-.hero .tagline {
-  margin-top: 16px;
-  font-size: clamp(1rem, 2.5vw, 1.25rem);
-  color: var(--accent);
-  font-weight: 500;
-}
-.hero .sub {
-  margin-top: 12px;
-  color: var(--muted);
-  max-width: 520px;
-}
-.hero .meta {
-  margin-top: 32px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-.hero .meta span {
-  font-size: .85rem;
-  color: var(--muted);
-  border: 1px solid var(--border);
-  padding: 4px 12px;
-  border-radius: 999px;
-}
-.scroll-hint {
-  margin-top: 48px;
-  color: var(--muted);
-  font-size: .8rem;
-  animation: float 2.4s ease-in-out infinite;
-}
-@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://huey314.online/" />
 
-/* ---------- Sections ---------- */
-section { padding: 72px 0; }
-.section-title {
-  font-size: 1.4rem;
-  font-weight: 600;
-  margin-bottom: 28px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.section-title::before {
-  content: '';
-  width: 28px; height: 2px;
-  background: var(--accent);
-  display: inline-block;
-}
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 20px 24px;
-  margin-bottom: 16px;
-}
-.card h3 { font-size: 1.05rem; margin-bottom: 6px; }
-.card .period { color: var(--muted); font-size: .82rem; }
-.card p { color: var(--text); font-size: .95rem; margin-top: 6px; }
-.card p.muted { color: var(--muted); }
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="陈鸿晖 · Personal Space" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="陈鸿晖 · Personal Space" />
+    <meta
+      property="og:description"
+      content="我喜欢思考世界，也喜欢认真生活。关于一个普通人的生活、思考，以及那些尚未发生的相遇。"
+    />
+    <meta property="og:url" content="https://huey314.online/" />
+    <meta property="og:image" content="https://huey314.online/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="陈鸿晖 · Personal Space" />
 
-/* ---------- Interests ---------- */
-.interests { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-.interest {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 18px 20px;
-  transition: border-color .2s, transform .2s;
-}
-.interest:hover { border-color: var(--accent-2); transform: translateY(-3px); }
-.interest .emoji { font-size: 1.4rem; }
-.interest h4 { margin: 8px 0 4px; font-size: .98rem; }
-.interest p { color: var(--muted); font-size: .86rem; }
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="陈鸿晖 · Personal Space" />
+    <meta
+      name="twitter:description"
+      content="我喜欢思考世界，也喜欢认真生活。关于一个普通人的生活、思考，以及那些尚未发生的相遇。"
+    />
+    <meta name="twitter:image" content="https://huey314.online/og-image.png" />
 
-/* ---------- Footer ---------- */
-footer {
-  border-top: 1px solid var(--border);
-  padding: 40px 0 56px;
-  text-align: center;
-  color: var(--muted);
-  font-size: .85rem;
-}
-footer a { color: var(--accent-2); text-decoration: none; }
-footer a:hover { text-decoration: underline; }
-.filing { margin-top: 6px; }
-.filing-link { color: var(--accent-2) !important; text-decoration: none; display: inline-flex; align-items: center; vertical-align: middle; }
-.filing-link:hover { color: var(--accent-2) !important; text-decoration: underline; }
-
-/* ---------- Résumé entry (页脚低调入口) ---------- */
-.resume-entry { margin-bottom: 18px; }
-.resume-entry a {
-  color: var(--muted);
-  text-decoration: none;
-  font-size: .88rem;
-  border-bottom: 1px dashed var(--border);
-  padding-bottom: 1px;
-  transition: color .2s, border-color .2s;
-}
-.resume-entry a:hover { color: var(--accent); border-color: var(--accent); }
-
-/* ---------- Notes entry ---------- */
-.note-entry {
-  margin-top: 24px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 10px;
-}
-.note-entry a {
-  display: inline-block;
-  flex: 0 0 auto;
-  color: var(--accent);
-  border: 1px solid var(--accent);
-  padding: 8px 22px;
-  border-radius: 999px;
-  text-decoration: none;
-  font-size: .92rem;
-  transition: background .2s, transform .2s;
-}
-.note-entry a:hover { background: rgba(126,224,163,.1); transform: translateY(-2px); }
-
-@media (max-width: 600px) {
-  .note-entry { justify-content: center; row-gap: 10px; }
-  .note-entry a { text-align: center; flex: 0 0 auto; }
-}
-
-/* ---------- Reveal animation ---------- */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s, transform .6s; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
-</style>
-</head>
-<body>
-
-<!-- ================= HERO ================= -->
-<div class="hero">
-  <div class="container">
-    <div class="avatar-wrap reveal">
-      <img src="assets/avatar.png" alt="陈鸿晖头像" width="160" height="160">
-    </div>
-    <h1 class="reveal">陈鸿晖</h1>
-    <p class="tagline">物理学出身 · 半导体方案工程师 · 数码折腾党</p>
-    <p class="sub">
-      南京。白天在半导体行业跟芯片缺陷打交道，晚上折腾黑苹果、刷机、NAS 自托管，
-      骑车、读书，把一切能拆开的东西拆开看看。
-    </p>
-    <div class="meta">
-      <span>📍 南京</span>
-      <span>🎓 物理学</span>
-      <span>🔬 半导体 · FIB</span>
-      <span>💻 全栈折腾</span>
-    </div>
-    <div class="note-entry reveal">
-      <a href="/notes/">📓 我的笔记</a>
-      <a href="/dev/">🛠️ 开发相关</a>
-      <a href="/home/">🏠 我的家</a>
-    </div>
-    <div class="scroll-hint">↓ 往下看</div>
-  </div>
-</div>
-
-<!-- ================= ABOUT ================= -->
-<section id="about">
-  <div class="container">
-    <h2 class="section-title reveal">关于我</h2>
-    <div class="card reveal">
-      <p>
-        物理学专业出身，现在在南京工作。比起把日子过成一条直线，我更喜欢把手边的东西研究透：
-        Android 从 Magisk 刷到 KernelSU，黑苹果 OpenCore 配过好几台机器，给 AMD 主板解过 BIOS 锁，
-        电脑常年 Windows + Linux 双系统，家里还攒了台 7×24 小时跑的 NAS。
-      </p>
-      <p class="muted" style="margin-top:10px;">
-        折腾的乐趣在于把一个东西彻底搞明白 —— 搞明白之后，它才真正属于我。
-        这套逻辑也顺手用在了别处：骑车要摸清路线，读书要摸清作者想说什么。
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= INTERESTS ================= -->
-<section id="interests">
-  <div class="container">
-    <h2 class="section-title reveal">兴趣</h2>
-    <div class="interests">
-      <div class="interest reveal">
-        <div class="emoji">🚴</div>
-        <h4>骑行</h4>
-        <p>徐州读书时就有固定路线；最长纪录单日 85 公里，从南京雨花台骑到六合竹镇。</p>
-      </div>
-      <div class="interest reveal">
-        <div class="emoji">🎵</div>
-        <h4>音乐</h4>
-        <p>周杰伦、许嵩、陈奕迅、朴树；民谣、国风古风，也听钢琴纯音乐。</p>
-      </div>
-      <div class="interest reveal">
-        <div class="emoji">🎬</div>
-        <h4>电影</h4>
-        <p>最爱《宇宙探索编辑部》——理想主义者的浪漫，是相信外星人也相信眼前的生活。</p>
-      </div>
-      <div class="interest reveal">
-        <div class="emoji">🖥️</div>
-        <h4>折腾</h4>
-        <p>刷机、解锁、拆机、自托管……把每一台设备都调成自己喜欢的样子。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CONTACT ================= --><section id="contact">
-  <div class="container">
-    <h2 class="section-title reveal">联系我</h2>
-    <div class="card reveal">
-      <p>欢迎交流半导体、数码折腾、骑行路线，或者任何有趣的想法。</p>
-      <p class="muted" style="margin-top:8px;">
-        GitHub：<a href="https://github.com/Chan314212" target="_blank" rel="noopener" style="color:var(--accent-2);">https://github.com/Chan314212</a>
-        <span style="color:var(--border);"> · </span>
-        邮箱：<span id="email">chhh314212@outlook.com</span>
-      </p>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <p class="resume-entry"><a href="/resume/">工作经历与技能 →</a></p>
-    <p>© <span id="year"></span> 陈鸿晖 · 用物理学的方式理解世界，用工程师的方式改造世界</p>
-    <p style="margin-top:6px;">Powered by <a href="https://pages.edgeone.cloud" target="_blank" rel="noopener">EdgeOne Pages</a></p>
-    <p class="filing"><a class="filing-link" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2026058485号-1</a> · <a class="filing-link" href="https://beian.mps.gov.cn/#/query/webSearch?code=32011402012693" target="_blank" rel="noopener">苏公网安备32011402012693号</a></p>
-  </div>
-</footer>
-
-<script>
-// 年份
-document.getElementById('year').textContent = new Date().getFullYear();
-
-// 滚动渐显
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
-</body>
+    <!-- 微信 / QQ 旧版爬虫兼容 -->
+    <link rel="image_src" href="https://huey314.online/og-image.png" />
+    <meta itemprop="image" content="https://huey314.online/og-image.png" />
+    <script type="module" crossorigin src="/assets/index-C-r4PxzM.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BnksXlB6.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
